@@ -142,10 +142,10 @@
       <!-- CARD 2 -->
       <article class="card-etapa card-bg rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between" aria-labelledby="card2-titulo" data-title="card2-titulo" data-text="card2-texto" data-img="img-card-2">
         <div>
-          <div class="relative bg-slate-200 h-64 flex items-center justify-center overflow-hidden">
+          <div class="relative bg-slate-200 h-auto flex items-center justify-center overflow-hidden">
             <img 
               id="img-card-2" 
-              src="img/MAPAGEO.jpeg" 
+              src="img/GEO2.jpeg" 
               alt="mapeando os corredores da escola com bengala e navegando por rampas e obstáculos." 
               class="w-full h-auto object-contain block"/>
            <!-- <label for="input-img-2" class="btn-upload absolute bottom-2 right-2 text-xs px-3 py-2 rounded-lg cursor-pointer flex items-center gap-1 focus-ring">
@@ -154,14 +154,15 @@
             <input type="file" id="input-img-2" accept="image/*" class="sr-only input-foto" data-target="img-card-2">
           </div>
           <div class="p-6">
-            <span class="card-tag card-tag-geografia text-xs font-bold uppercase tracking-widest">Etapa 2 • Geografia Tátil - Confecção de mapa tátil e maquete (Em construção)</span>
-            <h3 id="card2-titulo" class="card-title text-xl font-bold mt-1 mb-2">2. Confecção da Maquete Interativa (Em construção)</h3>
+            <span class="card-tag card-tag-geografia text-xs font-bold uppercase tracking-widest">Etapa 2 • Geografia Tátil - Confecção de mapa tátil e maquete </span>
+            <h3 id="card2-titulo" class="card-title text-xl font-bold mt-1 mb-2">2. Confecção da Maquete</h3>
             <p id="card2-texto" class="card-text text-base leading-relaxed">
-              Transformamos o mapeamento em uma experiência tátil utilizando materiais recicláveis e sustentáveis. 
-              A turma produziu o mapa tátil aplicando diferentes texturas — como lixas e E.V.A. — para representar
-              os tipos de piso, os corredores e as divisões da escola. 
-              Cada elemento foi pensado para que o estudante cego pudesse reconhecer e memorizar o espaço escolar com total autonomia 
-              através do toque.
+              A partir do mapeamento inicial, construímos a maquete como representação física do corredor
+              principal da escola e iniciamos a confecção do mapa tátil com materiais recicláveis e 
+              sustentáveis. <br>
+              O projeto do mapa tátil busca traduzir os corredores, os acessos e as divisões dos 
+              ambientes em relevos e formas acessíveis, permitindo que o estudante cego reconheça 
+              e memorize o espaço escolar com autonomia através do toque.
             </p>
           </div>
         </div>
@@ -209,22 +210,24 @@
       <!-- CARD 4 -->
       <article class="card-etapa card-bg rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between" aria-labelledby="card4-titulo" data-title="card4-titulo" data-text="card4-texto" data-img="img-card-4">
         <div>
-          <div class="relative bg-slate-200 h-64 flex items-center justify-center overflow-hidden">
-            <img id="img-card-4" src="https://via.placeholder.com/600x400?text=Foto+4:+Programação+do+Codigo" alt="Aluno digitando o código de programação no computador conectado ao protótipo" class="w-full h-full object-cover">
-            <label for="input-img-4" class="btn-upload absolute bottom-2 right-2 text-xs px-3 py-2 rounded-lg cursor-pointer flex items-center gap-1 focus-ring">
+          <div class="relative bg-slate-200 w-full flex items-center justify-center">
+            <img id="img-card-4" src="img/P1.jpeg" alt="Código de programação no computador conectado ao protótipo" class="w-full h-full object-cover">
+           <!-- <label for="input-img-4" class="btn-upload absolute bottom-2 right-2 text-xs px-3 py-2 rounded-lg cursor-pointer flex items-center gap-1 focus-ring">
               📷 Inserir Foto 4
-            </label>
+            </label> -->
             <input type="file" id="input-img-4" accept="image/*" class="sr-only input-foto" data-target="img-card-4">
           </div>
           <div class="p-6">
-            <span class="card-tag card-tag-robotica text-xs font-bold uppercase tracking-widest">Etapa 4 • Programação (Em construção)</span>
-            <h3 id="card4-titulo" class="card-title text-xl font-bold mt-1 mb-2">4. Programação e Lógica do Sensor (Em construção)</h3>
+            <span class="card-tag card-tag-robotica text-xs font-bold uppercase tracking-widest">Etapa 4 • Programação </span>
+            <h3 id="card4-titulo" class="card-title text-xl font-bold mt-1 mb-2">4. Programação e Lógica do Sensor </h3>
             <p id="card4-texto" class="card-text text-base leading-relaxed">
-              Desenvolvemos o código de programação responsável pela lógica de reconhecimento e processamento dos dados! 
-              A equipe responsável pela codificação programou o sistema para calibrar o foco e o tempo de leitura da câmera, 
-              garantindo que a aproximação a cerca de 50 cm do QR Code acione instantaneamente a captura. 
-              O código converte esses dados visuais em comandos que o aplicativo CardBoot e o TalkBack interpretam para sintetizar a 
-              rota em áudio.
+              Desenvolvemos o código de programação responsável pela lógica de reconhecimento e 
+              processamento dos dados! A equipe responsável pela codificação programou o 
+              sistema para calibrar o foco e o tempo de leitura da câmera, garantindo que a 
+              aproximação a cerca de 50 cm do QR Code acione instantaneamente a captura. <br>
+              Nesta versão do protótipo para apresentação, o código valida a identificação dos 
+              pontos mapeados, preparando a base lógica para a futura implementação na bengala com o 
+              aplicativo CardBoot e o leitor TalkBack.
             </p>
           </div>
         </div>
@@ -236,23 +239,26 @@
       </article>
 
       <!-- CARD 5 -->
-      <article class="card-etapa card-bg rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between" aria-labelledby="card5-titulo" data-title="card5-titulo" data-text="card5-texto" data-img="img-card-5">
+      <article class="card-etapa card-bg rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between" aria-labelledby="card1-titulo" data-title="card1-titulo" data-text="card1-texto" data-img="img-card-1">
         <div>
-          <div class="relative bg-slate-200 h-64 flex items-center justify-center overflow-hidden">
-            <img id="img-card-5" src="https://via.placeholder.com/600x400?text=Foto+5:+Montagem+do+Prototipo" alt="Fixação dos componentes eletrônicos e bateria na haste da bengala" class="w-full h-full object-cover">
-            <label for="input-img-5" class="btn-upload absolute bottom-2 right-2 text-xs px-3 py-2 rounded-lg cursor-pointer flex items-center gap-1 focus-ring">
-              📷 Inserir Foto 5
-            </label>
+          <div class="relative bg-slate-200 w-full flex items-center justify-center">
+            <img id="img-card-5" src="img/P3.jpeg" alt="Fixação dos componentes eletrônicos e bateria na haste da bengala" class="w-full h-full object-cover">
+           <!-- <label for="input-img-5" class="btn-upload absolute bottom-2 right-2 text-xs px-3 py-2 rounded-lg cursor-pointer flex items-center gap-1 focus-ring">
+               📷 Inserir Foto 5 
+            </label> -->
             <input type="file" id="input-img-5" accept="image/*" class="sr-only input-foto" data-target="img-card-5">
           </div>
           <div class="p-6">
-            <span class="card-tag card-tag-integracao text-xs font-bold uppercase tracking-widest">Etapa 5 • Integração (Em construção)</span>
-            <h3 id="card5-titulo" class="card-title text-xl font-bold mt-1 mb-2">5. Integração na Maquete (Em construção)</h3>
+            <span class="card-tag card-tag-integracao text-xs font-bold uppercase tracking-widest">Etapa 5 • Integração </span>
+            <h3 id="card5-titulo" class="card-title text-xl font-bold mt-1 mb-2">5. Integração na Maquete </h3>
             <p id="card5-texto" class="card-text text-base leading-relaxed">
-              Com o circuito montado, iniciamos a integração do protótipo com a maquete tátil para os primeiros testes de navegação. 
-              A câmera do robô lê os QR Codes espalhados pelo percurso e transmite as informações ao aplicativo CardBoot no celular. 
-              Através do TalkBack, o sistema sintetiza em áudio as rotas exatas para o estudante chegar aos laboratórios e salas de aula.
-              A estrutura conta com bateria recarregável e suporte ergonômico e leve.
+              Com o circuito montado, iniciamos a integração do protótipo com a representação da 
+              escola para os primeiros testes de navegação. Nesta fase, 
+              a câmera do robô realiza a busca dos QR Codes espalhados pelo percurso para 
+              identificar os ambientes e validar o reconhecimento de rotas em direção aos 
+              laboratórios e salas de aula. A estrutura conta com bateria recarregável e 
+              suporte ergonômico e leve, preparando a base tecnológica para as futuras etapas 
+              de áudio no celular e adaptação na bengala.
             </p>
           </div>
         </div>
@@ -266,23 +272,26 @@
       <!-- CARD 6 -->
       <article class="card-etapa card-bg rounded-2xl shadow-md overflow-hidden border border-slate-200 flex flex-col justify-between" aria-labelledby="card6-titulo" data-title="card6-titulo" data-text="card6-texto" data-img="img-card-6">
         <div>
-          <div class="relative bg-slate-200 h-64 flex items-center justify-center overflow-hidden">
-            <img id="img-card-6" src="https://via.placeholder.com/600x400?text=Foto+6:+Testes+Práticos" alt="Aluno testando a bengala inteligente navegando no percurso com a maquete sensorial" class="w-full h-full object-cover">
-            <label for="input-img-6" class="btn-upload absolute bottom-2 right-2 text-xs px-3 py-2 rounded-lg cursor-pointer flex items-center gap-1 focus-ring">
+          <div class="relative bg-slate-200 w-full flex items-center justify-center">
+            <img id="img-card-6" src="img/P2.jpeg" alt="Testando o protótipo com o circuito" class="w-full h-full object-cover">
+          <!-- <label for="input-img-6" class="btn-upload absolute bottom-2 right-2 text-xs px-3 py-2 rounded-lg cursor-pointer flex items-center gap-1 focus-ring">
               📷 Inserir Foto 6
-            </label>
+            </label> -->
             <input type="file" id="input-img-6" accept="image/*" class="sr-only input-foto" data-target="img-card-6">
           </div>
           <div class="p-6">
-            <span class="card-tag card-tag-integracao text-xs font-bold uppercase tracking-widest">Etapa 6 • Teste & Validação (Em construção)</span>
-            <h3 id="card6-titulo" class="card-title text-xl font-bold mt-1 mb-2">6. Testes Práticos e Validação Inclusiva (Em construção)</h3>
+            <span class="card-tag card-tag-integracao text-xs font-bold uppercase tracking-widest">Etapa 6 • Teste & Validação </span>
+            <h3 id="card6-titulo" class="card-title text-xl font-bold mt-1 mb-2">6. Testes Práticos e Validação Inclusiva </h3>
             <p id="card6-texto" class="card-text text-base leading-relaxed">
-              EM CONSTRUÇÃO. IDEIA E IRÁ SER MELHORADA, SÓ ESBOÇO: <br>
-              Validação do Protótipo e Impacto Inclusivo: estamos realizando as simulações práticas para homologar o sistema de navegação 
-              por áudio. Testamos a precisão da leitura dos QR Codes na maquete e a clareza das orientações do aplicativo CardBoot 
-              com o TalkBack. Essa etapa comprovou o valor fundamental da interdisciplinaridade entre a Geografia — que forneceu o
-              mapeamento espacial e a análise cartográfica tátil — e a Robótica, que viabilizou a automação do sistema. 
-              O projeto valida o uso de tecnologias assistivas de baixo custo como ferramenta real de mobilidade e inclusão escolar.
+              Validação do Protótipo e Impacto Inclusivo <br>
+              Estamos realizando as simulações práticas para validar a precisão da leitura dos 
+              QR Codes na representação da escola e o funcionamento geral do protótipo. 
+              Essa etapa comprova o valor fundamental da interdisciplinaridade 
+              entre a Geografia — que forneceu o mapeamento espacial e a base para a cartografia tátil — 
+              e a Robótica, que viabilizou a automação do sistema. O projeto demonstra o potencial das 
+              tecnologias assistivas de baixo custo como ferramenta de mobilidade e inclusão escolar, 
+              preparando o caminho para a futura implementação na bengala com integração ao CardBoot e 
+              ao TalkBack.
             </p>
           </div>
         </div>
@@ -302,7 +311,7 @@
       <p class="font-semibold footer-text-bright">Projeto Apresentado na FECIBA • Feira de Ciências, Empreendedorismo Social 
         e Inovação da Bahia</p>
       <p class="footer-text font-medium">Desenvolvido de forma interdisciplinar: Robótica & Geografia,<br>
-        Por José Leandro, Pamela, Samile e todos os alunos do 2º INFORMÁTICA VESPERTINO <br>
+        Por José Leandro, Jadson, Pamela, Samile e todos os alunos do 2º INFORMÁTICA VESPERTINO <br>
         Profª Orientadora: Rosinery Medeiros <br>
         Profª Coorientadora: Maraísa Santana <br>
         Colaboradoras e Estudantes Egressas do Góes Calmon: Rafaella Valente e Taiana Pontes <br>
